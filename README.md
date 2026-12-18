@@ -4,7 +4,7 @@
 
 Elastic Net reduced test RMSE by **41.18%** compared with predicting the training mean. Five-fold cross-validation selected it before test scores were compared. Lasso had the lowest observed test error, but the difference was small.
 
-[View the notebook](house_price_regression.ipynb) · [Run in Google Colab](https://colab.research.google.com/github/malleo98/house-price-regression/blob/main/house_price_regression.ipynb) · [Source CSV](https://proai-datasets.s3.eu-west-3.amazonaws.com/housing.csv)
+[View the notebook](house_price_regression.ipynb) · [Run in Google Colab](https://colab.research.google.com/github/matteocasella98/house-price-regression/blob/main/house_price_regression.ipynb) · [Source CSV](https://proai-datasets.s3.eu-west-3.amazonaws.com/housing.csv)
 
 ## Data and design
 
